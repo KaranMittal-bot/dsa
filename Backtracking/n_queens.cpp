@@ -13,7 +13,9 @@ void printboard(vector<vector<char>> board){
     }
 
     cout<<"----------------\n";
-}
+}   
+
+//random commit
 
 bool isSafe(vector<vector<char>> board , int row , int col){
 
